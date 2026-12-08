@@ -421,9 +421,13 @@
       delay = Float32Array.from({ length: count }, () => Math.random() * 0.35);
 
       build(index);
+      /* New arrays above start at zero, so any morph still in flight would
+         animate from the top-left corner and briefly show a shrunken word.
+         Snap straight to the freshly sampled targets instead. */
+      morphAt = -Infinity;
       for (let i = 0; i < count; i++) {
         if (started) { posX[i] = tgtX[i]; posY[i] = tgtY[i]; }
-        else { offX[i] = Math.random() * W; offY[i] = Math.random() * H; }
+        else { posX[i] = Math.random() * W; posY[i] = Math.random() * H; }
       }
       draw();
     };
