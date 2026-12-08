@@ -1,0 +1,392 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1" />
+<title>Verdant — Made. Built. Delivered.</title>
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 40 40'%3E%3Cg fill='none' stroke='%23D6F7E8' stroke-width='1.6'%3E%3Ccircle cx='15' cy='24' r='8'/%3E%3Ccircle cx='25' cy='24' r='8'/%3E%3Ccircle cx='20' cy='15' r='8'/%3E%3C/g%3E%3C/svg%3E" />
+<script>
+  /* A reload always starts at the top, never at the last scroll position. */
+  (function () {
+    var nav = performance.getEntriesByType && performance.getEntriesByType('navigation')[0];
+    var type = nav ? nav.type
+      : (performance.navigation && performance.navigation.type === 1 ? 'reload' : '');
+    if (type !== 'reload') return;
+    if ('scrollRestoration' in history) history.scrollRestoration = 'manual';
+    var toTop = function () {
+      try { scrollTo({ top: 0, left: 0, behavior: 'instant' }); }
+      catch (e) { scrollTo(0, 0); }
+    };
+    document.addEventListener('DOMContentLoaded', toTop);
+    addEventListener('load', toTop);
+  })();
+</script>
+<meta name="description" content="Verdant is one company with three trades: an apparel house, a property studio and a delivery network. Made, built and delivered under one standard." />
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Instrument+Serif:ital@0;1&family=Inter+Tight:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+
+<!-- ── LOADER (Webild · Loaders / Loader Counter + Loader Cube + Wordmark Build) ── -->
+<div class="preloader" id="preloader">
+  <div class="preloader-grid" aria-hidden="true"></div>
+  <div class="preloader-inner">
+    <div class="loader-cube" aria-hidden="true">
+      <span class="face f1"></span><span class="face f2"></span><span class="face f3"></span>
+      <span class="face f4"></span><span class="face f5"></span><span class="face f6"></span>
+    </div>
+    <div class="loader-meta">
+      <span class="loader-count" id="loaderCount">0</span><span class="pct">%</span>
+    </div>
+    <div class="loader-wordmark" aria-hidden="true">
+      <span>V</span><span>E</span><span>R</span><span>D</span><span>A</span><span>N</span><span>T</span>
+    </div>
+    <div class="loader-bar"><i id="loaderBar"></i></div>
+    <div class="loader-caption">opening the group</div>
+  </div>
+</div>
+
+<!-- ── CURSOR (Webild · Animation / Inverting Blend Cursor + Cursor Label) ── -->
+<div class="cursor" id="cursor" aria-hidden="true">
+  <span class="cursor-ring"></span>
+  <span class="cursor-dot"></span>
+  <span class="cursor-label" id="cursorLabel"></span>
+</div>
+
+<!-- ── BACKGROUND (Webild · Backgrounds / Aurora + Grid Lines + Corner Glow + Noise) ── -->
+<div class="bg-layers" aria-hidden="true">
+  <div class="bg-aurora"></div>
+  <div class="bg-grid"></div>
+  <div class="bg-glow g1"></div>
+  <div class="bg-glow g2"></div>
+  <div class="bg-noise"></div>
+</div>
+
+<!-- ── NAVBAR ── -->
+<header class="nav" id="nav">
+  <div class="nav-inner glass">
+    <a class="brand" href="index.html" data-cursor="Top">
+      <svg class="brand-mark" viewBox="0 0 40 40" fill="none" aria-hidden="true">
+        <g stroke="currentColor" stroke-width="1.5">
+          <circle cx="15" cy="24" r="8"/><circle cx="25" cy="24" r="8"/><circle cx="20" cy="15" r="8"/>
+        </g>
+        <circle cx="20" cy="21" r="2.4" fill="currentColor"/>
+      </svg>
+      <span>verdant</span>
+    </a>
+    <nav class="nav-links" aria-label="Divisions">
+      <a href="apparel.html">Apparel</a>
+      <a href="property.html">Property</a>
+      <a href="logistics.html">Delivery</a>
+      <a href="#about">Company</a>
+    </nav>
+    <div class="nav-cta">
+      <a class="btn btn-ghost" href="#contact">Contact</a>
+      <a class="btn btn-primary" href="#contact" data-magnetic>Start a project <span class="arr">↗</span></a>
+    </div>
+  </div>
+</header>
+
+<main id="top">
+
+  <!-- ── HERO (Webild · Sections / Hero + Animation / Depth Tilt, Mouse Parallax, Word Reveal) ── -->
+  <section class="hero">
+    <div class="hero-copy">
+      <div class="pill glass" data-reveal>
+        <span class="dot live"></span> Est. 2014 · London · Rotterdam · Lisbon
+      </div>
+      <h1 data-reveal>
+        Made. Built.<br>
+        <em class="serif">Delivered.</em>
+      </h1>
+      <p class="hero-sub" data-reveal>
+        Verdant is one company with three trades: a clothing house, a property
+        studio and a delivery network. Different disciplines, one standard of finish.
+      </p>
+      <div class="hero-actions" data-reveal>
+        <a class="btn btn-primary btn-lg" href="#contact" data-magnetic>
+          Start a project <span class="arr">→</span>
+        </a>
+        <a class="btn btn-glass btn-lg" href="#divisions" data-cursor="Explore">
+          Explore the divisions <span class="arr">↗</span>
+        </a>
+      </div>
+      <div class="hero-facts" data-reveal>
+        <div><b>12 yrs</b><span>in business</span></div>
+        <div><b>61</b><span>partner brands</span></div>
+        <div><b>2,300</b><span>homes managed</span></div>
+        <div><b>4.8M</b><span>parcels a year</span></div>
+      </div>
+    </div>
+
+    <div class="hero-stage" id="heroStage">
+      <div class="tri-stage">
+        <div class="tri-stack">
+          <div class="tri-panel tri-a">
+            <figure>
+              <img src="assets/apparel.jpg" alt="Model in a tailored emerald coat in a dark studio" />
+              <figcaption><span>Apparel</span><span>AW26</span></figcaption>
+            </figure>
+          </div>
+          <div class="tri-panel tri-b">
+            <figure>
+              <img src="assets/property.jpg" alt="Modern residential building at dusk with warm lit windows" />
+              <figcaption><span>Property</span><span>Marlow Court</span></figcaption>
+            </figure>
+          </div>
+          <div class="tri-panel tri-c">
+            <figure>
+              <img src="assets/delivery.jpg" alt="Delivery van on a wet city street at night" />
+              <figcaption><span>Delivery</span><span>Night routes</span></figcaption>
+            </figure>
+          </div>
+        </div>
+        <div class="tri-core glass">
+          <small>Verdant group</small>
+          <b>made · built · delivered</b>
+        </div>
+        <div class="tri-note tri-n1 glass">
+          <span class="n-dot"></span>
+          <div><b>Parcel 0214</b><span>out for delivery · 14:32</span></div>
+        </div>
+        <div class="tri-note tri-n2 glass">
+          <span class="n-dot"></span>
+          <div><b>Marlow Court</b><span>4 of 12 homes reserved</span></div>
+        </div>
+      </div>
+    </div>
+
+    <div class="hero-marquee" aria-hidden="true">
+      <div class="marquee" data-marquee>
+        <div class="marquee-track">
+          <span>apparel</span><span class="pill-m">cut in portugal</span>
+          <span>property</span><span class="pill-m">built to stay</span>
+          <span>delivery</span><span class="pill-m">routes that hold</span>
+          <span>apparel</span><span class="pill-m">cut in portugal</span>
+          <span>property</span><span class="pill-m">built to stay</span>
+          <span>delivery</span><span class="pill-m">routes that hold</span>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ── DIVISIONS ── -->
+  <section class="section" id="divisions">
+    <div class="section-head">
+      <span class="kicker" data-reveal>01 · Divisions</span>
+      <h2 data-reveal>Three trades, one <em class="serif">standard.</em></h2>
+      <p data-reveal>Each division runs its own studio and its own people. What they share is the way the work is finished — measured twice, made once, delivered when we said.</p>
+    </div>
+
+    <div class="division-grid">
+      <a class="division" href="apparel.html" data-reveal data-cursor="Apparel">
+        <img src="assets/apparel.jpg" alt="Emerald outerwear from the Verdant AW26 collection" />
+        <div class="division-top"><span>01 · Apparel</span><span>AW26</span></div>
+        <div class="division-body">
+          <h3>Clothing, cut to last.</h3>
+          <p>Outerwear, knitwear and uniform programmes made with nine mills across Portugal, Italy and the UK.</p>
+          <div class="division-foot"><span>Explore apparel</span><span class="division-arrow">↗</span></div>
+        </div>
+      </a>
+
+      <a class="division" href="property.html" data-reveal data-cursor="Property">
+        <img src="assets/property.jpg" alt="Verdant property development at dusk" />
+        <div class="division-top"><span>02 · Property</span><span>2,300 homes</span></div>
+        <div class="division-body">
+          <h3>Places with a long lease.</h3>
+          <p>Acquisition, refurbishment and management of homes and small commercial spaces across three cities.</p>
+          <div class="division-foot"><span>Explore property</span><span class="division-arrow">↗</span></div>
+        </div>
+      </a>
+
+      <a class="division" href="logistics.html" data-reveal data-cursor="Delivery">
+        <img src="assets/delivery.jpg" alt="Verdant delivery van on a night route" />
+        <div class="division-top"><span>03 · Delivery</span><span>4.8M / yr</span></div>
+        <div class="division-body">
+          <h3>Goods that arrive whole.</h3>
+          <p>Same-day, next-day and dedicated fleet routes, with tracking our partners can actually read.</p>
+          <div class="division-foot"><span>Explore delivery</span><span class="division-arrow">↗</span></div>
+        </div>
+      </a>
+    </div>
+  </section>
+
+  <!-- ── COMPANY (Webild · Animation / Word Swap Headline + Sections / About) ── -->
+  <section class="section" id="about">
+    <div class="split">
+      <div>
+        <span class="kicker" data-reveal>02 · The company</span>
+        <h2 data-reveal>
+          We make for the way people
+          <span class="word-swap" data-word-swap="dress|live|move|build">dress</span>.
+        </h2>
+        <p data-reveal>Verdant started in 2014 as a two-person pattern room above a joinery in Hackney. The joinery became a property studio, the pattern room became a clothing house, and the van we bought to move samples became a delivery network.</p>
+        <p data-reveal>Twelve years later we still run all three from the same building — one finance desk, one quality standard, one phone number when something goes wrong.</p>
+        <div class="hero-actions" data-reveal>
+          <a class="btn btn-glass" href="#contact" data-cursor="Talk">Meet the company <span class="arr">↗</span></a>
+        </div>
+      </div>
+      <div class="split-media" data-reveal>
+        <img src="assets/fabric.jpg" alt="Close-up of emerald wool and linen fabric woven in the Verdant studio" />
+      </div>
+    </div>
+  </section>
+
+  <!-- ── METRICS (Webild · Sections / Metrics + Loader Counter) ── -->
+  <section class="section tight">
+    <div class="metrics glass" data-reveal>
+      <div class="metric"><b class="counter" data-count="12" data-suffix="">0</b><span>years in business</span></div>
+      <div class="metric"><b class="counter" data-count="61" data-suffix="">0</b><span>partner brands</span></div>
+      <div class="metric"><b class="counter" data-count="2300" data-suffix="">0</b><span>homes under management</span></div>
+      <div class="metric"><b class="counter" data-count="4.8" data-suffix="M">0</b><span>parcels moved a year</span></div>
+    </div>
+  </section>
+
+  <!-- ── SELECTED WORK (Webild · Animation / Horizontal Scroll Section, Tilted Card Slideshow) ── -->
+  <section class="hscroll" id="work">
+    <div class="hscroll-sticky">
+      <div class="hscroll-head">
+        <div>
+          <span class="kicker">03 · Selected work</span>
+          <h2>Recent things we<br><em class="serif">finished.</em></h2>
+        </div>
+        <div class="hscroll-progress"><i></i></div>
+      </div>
+      <div class="hscroll-track" id="hTrack">
+        <a class="space-card glass" href="apparel.html" data-tilt data-cursor="Apparel">
+          <div class="space-cover"><img src="assets/apparel.jpg" alt="AW26 outerwear campaign" /><span class="space-glyph">◍</span></div>
+          <div class="space-body">
+            <h3>AW26 Outerwear</h3>
+            <p>A twelve-piece winter collection in recycled wool, cut and sampled in-house.</p>
+            <div class="space-foot"><span>Apparel</span><span>Shipped Sept 2026</span></div>
+          </div>
+        </a>
+        <a class="space-card glass" href="property.html" data-tilt data-cursor="Property">
+          <div class="space-cover"><img src="assets/property.jpg" alt="Marlow Court development" /><span class="space-glyph">◔</span></div>
+          <div class="space-body">
+            <h3>Marlow Court</h3>
+            <p>Eighteen flats and a shared courtyard, refurbished from a 1970s office block.</p>
+            <div class="space-foot"><span>Property</span><span>Completed June 2026</span></div>
+          </div>
+        </a>
+        <a class="space-card glass" href="logistics.html" data-tilt data-cursor="Delivery">
+          <div class="space-cover"><img src="assets/delivery.jpg" alt="Night delivery routes" /><span class="space-glyph">✦</span></div>
+          <div class="space-body">
+            <h3>Night Routes</h3>
+            <p>A quiet-hours delivery window for three retailers across central London.</p>
+            <div class="space-foot"><span>Delivery</span><span>Live since 2025</span></div>
+          </div>
+        </a>
+        <a class="space-card glass" href="apparel.html" data-tilt data-cursor="Apparel">
+          <div class="space-cover"><img src="assets/fabric.jpg" alt="Field uniform fabric" /><span class="space-glyph">◐</span></div>
+          <div class="space-body">
+            <h3>Field Uniform</h3>
+            <p>A 400-person workwear programme with repair and resale built into the contract.</p>
+            <div class="space-foot"><span>Apparel</span><span>Rolling since 2023</span></div>
+          </div>
+        </a>
+        <a class="space-card glass" href="property.html" data-tilt data-cursor="Property">
+          <div class="space-cover"><img src="assets/street.jpg" alt="Harbour Flats terraces" /><span class="space-glyph">◎</span></div>
+          <div class="space-body">
+            <h3>Harbour Flats</h3>
+            <p>Nine terraced homes brought back to letable condition in eleven weeks.</p>
+            <div class="space-foot"><span>Property</span><span>Handed over May 2026</span></div>
+          </div>
+        </a>
+      </div>
+    </div>
+  </section>
+
+  <!-- ── PARTICLE WORDS (Webild · Animation / Morphing Particle Words) ── -->
+  <section class="section particles-section" id="motion">
+    <div class="section-head">
+      <span class="kicker" data-reveal>04 · In motion</span>
+      <h2 data-reveal>One group, in its <em class="serif">natural state.</em></h2>
+      <p data-reveal>Three divisions, one supply chain. Run a cursor through the field and watch the work fall back into place — the way a good handover should.</p>
+    </div>
+    <div class="particle-stage" id="particleWords" data-particle-words="made|built|delivered|yours" data-reveal>
+      <canvas role="img" aria-label="Words forming out of particles: made, built, delivered, yours"></canvas>
+    </div>
+    <div class="particle-caption" data-reveal>
+      <span class="particle-live"><i class="dot live"></i> live particle field</span>
+      <span class="particle-legend">made <b>·</b> built <b>·</b> delivered <b>·</b> yours</span>
+    </div>
+  </section>
+
+  <!-- ── VOICES (Webild · Sections / Testimonial + Animation / Sticky Card Stack) ── -->
+  <section class="section testimonials" id="voices">
+    <div class="section-head">
+      <span class="kicker" data-reveal>05 · Voices</span>
+      <h2 data-reveal>People who kept the <em class="serif">phone number.</em></h2>
+    </div>
+    <div class="stack">
+      <article class="stack-card glass" style="--i:0">
+        <div class="quote-mark">“</div>
+        <p>The AW26 outerwear drop landed on the day they promised, in the store room, with the labels already swapped for ours. I have never had a launch that quiet.</p>
+        <div class="stack-foot"><span class="av" style="--g1:#5EBE97;--g2:#174D38">E</span><div><b>Elena Marsh</b><small>Buying director · North &amp; Pine</small></div><span class="stack-tag">Apparel</span></div>
+      </article>
+      <article class="stack-card glass" style="--i:1">
+        <div class="quote-mark">“</div>
+        <p>They took a tired office block and gave us eighteen flats that let in a week. The snag list was four lines long. Four.</p>
+        <div class="stack-foot"><span class="av" style="--g1:#2E7D5B;--g2:#D6F7E8">D</span><div><b>Daniel Okafor</b><small>Director · Merrow Estates</small></div><span class="stack-tag">Property</span></div>
+      </article>
+      <article class="stack-card glass" style="--i:2">
+        <div class="quote-mark">“</div>
+        <p>Our fulfilment used to be the part of the business I apologised for. Now customers mention the delivery in reviews. That is not a small thing.</p>
+        <div class="stack-foot"><span class="av" style="--g1:#174D38;--g2:#5EBE97">P</span><div><b>Priya Shah</b><small>Operations · Fold &amp; Co</small></div><span class="stack-tag">Delivery</span></div>
+      </article>
+    </div>
+  </section>
+
+  <!-- ── CONTACT (Webild · Sections / Contact) ── -->
+  <section class="join" id="contact">
+    <div class="join-inner glass" data-reveal data-tilt>
+      <span class="kicker">Start a project</span>
+      <h2>Tell us what you're<br>making <em class="serif">next.</em></h2>
+      <p>One form, one reply within two working days. Apparel, property, delivery — or all three at once.</p>
+      <form class="join-form">
+        <div class="field glass">
+          <span class="at">@</span>
+          <input type="email" placeholder="you@company.com" aria-label="Your email address" />
+        </div>
+        <button class="btn btn-primary" type="submit" data-cursor="Send" data-sent="Enquiry sent ✓">Send enquiry <span class="arr">→</span></button>
+      </form>
+      <div class="join-meta">
+        <span>London · Rotterdam · Lisbon</span>
+        <span>No newsletter, no CRM sequence</span>
+      </div>
+    </div>
+  </section>
+</main>
+
+<!-- ── FOOTER (Webild · Sections / Footer) ── -->
+<footer class="footer">
+  <div class="footer-grid">
+    <div class="footer-brand">
+      <a class="brand" href="#top">
+        <svg class="brand-mark" viewBox="0 0 40 40" fill="none" aria-hidden="true">
+          <g stroke="currentColor" stroke-width="1.5">
+            <circle cx="15" cy="24" r="8"/><circle cx="25" cy="24" r="8"/><circle cx="20" cy="15" r="8"/>
+          </g>
+          <circle cx="20" cy="21" r="2.4" fill="currentColor"/>
+        </svg>
+        <span>verdant</span>
+      </a>
+      <p>One company, three trades. Clothing, property and delivery since 2014.</p>
+      <span class="footer-status"><span class="dot live"></span> all three divisions operating</span>
+    </div>
+    <div class="footer-col"><b>Divisions</b><a href="apparel.html">Apparel</a><a href="property.html">Property</a><a href="logistics.html">Delivery</a></div>
+    <div class="footer-col"><b>Company</b><a href="#about">About</a><a href="#work">Selected work</a><a href="#voices">Voices</a><a href="#contact">Contact</a></div>
+    <div class="footer-col"><b>More</b><a href="library.html">Webild library</a><a href="#contact">Careers</a><a href="#contact">Press</a><a href="https://webild-mcp-components.vercel.app" target="_blank" rel="noopener">Webild ↗</a></div>
+  </div>
+  <div class="footer-bottom">
+    <span>© <span id="year">2026</span> Verdant Group Ltd. Made, built and delivered in London.</span>
+    <span class="footer-kit">Composed from Webild — Sections · Components · Animation · Loaders</span>
+  </div>
+</footer>
+
+<script src="app.js"></script>
+</body>
+</html>

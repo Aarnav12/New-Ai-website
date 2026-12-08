@@ -1,0 +1,287 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1" />
+<title>Delivery — Verdant</title>
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 40 40'%3E%3Cg fill='none' stroke='%23D6F7E8' stroke-width='1.6'%3E%3Ccircle cx='15' cy='24' r='8'/%3E%3Ccircle cx='25' cy='24' r='8'/%3E%3Ccircle cx='20' cy='15' r='8'/%3E%3C/g%3E%3C/svg%3E" />
+<script>
+  (function () {
+    var nav = performance.getEntriesByType && performance.getEntriesByType('navigation')[0];
+    var type = nav ? nav.type
+      : (performance.navigation && performance.navigation.type === 1 ? 'reload' : '');
+    if (type !== 'reload') return;
+    if ('scrollRestoration' in history) history.scrollRestoration = 'manual';
+    var toTop = function () {
+      try { scrollTo({ top: 0, left: 0, behavior: 'instant' }); }
+      catch (e) { scrollTo(0, 0); }
+    };
+    document.addEventListener('DOMContentLoaded', toTop);
+    addEventListener('load', toTop);
+  })();
+</script>
+<meta name="description" content="Verdant Delivery: same-day, next-day and dedicated fleet routes across London, Rotterdam and Lisbon, with tracking that reads like a sentence." />
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Instrument+Serif:ital@0;1&family=Inter+Tight:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+
+<div class="preloader" id="preloader">
+  <div class="preloader-grid" aria-hidden="true"></div>
+  <div class="preloader-inner">
+    <div class="loader-cube" aria-hidden="true">
+      <span class="face f1"></span><span class="face f2"></span><span class="face f3"></span>
+      <span class="face f4"></span><span class="face f5"></span><span class="face f6"></span>
+    </div>
+    <div class="loader-meta"><span class="loader-count" id="loaderCount">0</span><span class="pct">%</span></div>
+    <div class="loader-wordmark" aria-hidden="true">
+      <span>V</span><span>E</span><span>R</span><span>D</span><span>A</span><span>N</span><span>T</span>
+    </div>
+    <div class="loader-bar"><i id="loaderBar"></i></div>
+    <div class="loader-caption">loading the night routes</div>
+  </div>
+</div>
+
+<div class="cursor" id="cursor" aria-hidden="true">
+  <span class="cursor-ring"></span>
+  <span class="cursor-dot"></span>
+  <span class="cursor-label" id="cursorLabel"></span>
+</div>
+
+<div class="bg-layers" aria-hidden="true">
+  <div class="bg-aurora"></div>
+  <div class="bg-grid"></div>
+  <div class="bg-glow g1"></div>
+  <div class="bg-glow g2"></div>
+  <div class="bg-noise"></div>
+</div>
+
+<header class="nav" id="nav">
+  <div class="nav-inner glass">
+    <a class="brand" href="index.html" data-cursor="Home">
+      <svg class="brand-mark" viewBox="0 0 40 40" fill="none" aria-hidden="true">
+        <g stroke="currentColor" stroke-width="1.5"><circle cx="15" cy="24" r="8"/><circle cx="25" cy="24" r="8"/><circle cx="20" cy="15" r="8"/></g>
+        <circle cx="20" cy="21" r="2.4" fill="currentColor"/>
+      </svg>
+      <span>verdant</span>
+    </a>
+    <nav class="nav-links" aria-label="Divisions">
+      <a href="apparel.html">Apparel</a>
+      <a href="property.html">Property</a>
+      <a href="logistics.html" class="is-current">Delivery</a>
+      <a href="index.html#about">Company</a>
+    </nav>
+    <div class="nav-cta">
+      <a class="btn btn-ghost" href="#contact">Contact</a>
+      <a class="btn btn-primary" href="#contact" data-magnetic>Get rates <span class="arr">↗</span></a>
+    </div>
+  </div>
+</header>
+
+<main>
+
+  <!-- ── PAGE HERO ── -->
+  <section class="page-hero">
+    <div class="page-hero-copy">
+      <span class="kicker" data-reveal>Verdant Delivery · Network 2026</span>
+      <h1 data-reveal>Goods that<br><em>arrive whole.</em></h1>
+      <p class="lede" data-reveal>Same-day, next-day and dedicated fleet routes across three cities. One depot, one tracking feed, and a phone number that reaches a person who knows the van.</p>
+      <div class="hero-actions" data-reveal>
+        <a class="btn btn-primary btn-lg" href="#rates" data-magnetic>See rates <span class="arr">→</span></a>
+        <a class="btn btn-glass btn-lg" href="#tracking" data-cursor="Track">Track a parcel <span class="arr">↗</span></a>
+      </div>
+      <div class="hero-facts" data-reveal>
+        <div><b>4.8M</b><span>parcels a year</span></div>
+        <div><b>99.2%</b><span>on time</span></div>
+        <div><b>38</b><span>electric vans</span></div>
+      </div>
+    </div>
+    <div class="page-hero-media" data-reveal>
+      <img src="assets/delivery.jpg" alt="A Verdant delivery van on a wet city street at night" />
+      <div class="media-badge glass">
+        <div><b>Night routes</b><small>Quiet hours · central London</small></div>
+        <span class="tag">Live</span>
+      </div>
+    </div>
+  </section>
+
+  <!-- ── TRACKING ── -->
+  <section class="section" id="tracking">
+    <div class="section-head">
+      <span class="kicker" data-reveal>01 · Tracking</span>
+      <h2 data-reveal>A status you can <em class="serif">read.</em></h2>
+      <p data-reveal>No codes to decode. Every parcel shows where it is, who has it and when it will reach the door — the same feed our dispatch team sees.</p>
+    </div>
+
+    <div class="track glass" data-reveal>
+      <div class="track-map">
+        <div class="track-grid"></div>
+        <svg viewBox="0 0 420 420" preserveAspectRatio="none" aria-hidden="true">
+          <path class="track-line" d="M46 356 C120 320 128 250 198 232 S318 164 368 62" />
+          <circle class="track-pin" cx="46" cy="356" r="4" />
+          <circle class="track-pin ring" cx="368" cy="62" r="4" />
+          <circle class="track-pin" cx="368" cy="62" r="4" />
+        </svg>
+        <span class="track-eta glass"><b>14:32</b> · 4 stops away</span>
+      </div>
+      <div class="track-info">
+        <span class="kicker">Live · parcel VD-0214</span>
+        <h3>Out for delivery</h3>
+        <p>Camden depot → Shoreditch · 6.4 km · electric van 12</p>
+        <ol class="track-steps">
+          <li class="done"><span class="node"></span><div><b>Picked up</b><small>Verdant depot, Camden</small></div><time>09:12</time></li>
+          <li class="done"><span class="node"></span><div><b>Sorted</b><small>North hub · bay 4</small></div><time>10:04</time></li>
+          <li class="done"><span class="node"></span><div><b>On the van</b><small>Driver: Sam O.</small></div><time>11:40</time></li>
+          <li class="now"><span class="node"></span><div><b>Out for delivery</b><small>4 stops away</small></div><time>13:58</time></li>
+          <li><span class="node"></span><div><b>Delivered</b><small>Signature required</small></div><time>Est. 14:32</time></li>
+        </ol>
+        <div class="track-foot"><span>Updated 40 seconds ago</span><a class="btn btn-glass" href="#contact">Track another <span class="arr">↗</span></a></div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ── RATES (Webild · Sections / Pricing) ── -->
+  <section class="section" id="rates">
+    <div class="section-head">
+      <span class="kicker" data-reveal>02 · Rates</span>
+      <h2 data-reveal>Priced per parcel, <em class="serif">not per surprise.</em></h2>
+      <p data-reveal>Published rates for the three routes we run. Fuel, insurance and a photo at the door are already inside the number.</p>
+    </div>
+    <div class="pricing-grid">
+      <article class="price glass" data-tilt data-reveal>
+        <span class="price-name">Same-day</span>
+        <div class="price-amount"><b>£7.90</b><span>/parcel</span></div>
+        <p>Ordered before 11:00, delivered by 22:00 inside the M25.</p>
+        <ul>
+          <li>Live tracking</li><li>Photo at the door</li><li>One retry included</li><li>Up to 15 kg</li>
+        </ul>
+        <a class="btn btn-glass" href="#contact" data-magnetic>Request rates</a>
+      </article>
+      <article class="price glass featured" data-tilt data-reveal>
+        <span class="price-badge">most used</span>
+        <span class="price-name">Next-day</span>
+        <div class="price-amount"><b>£4.20</b><span>/parcel</span></div>
+        <p>Nationwide by 18:00 the next working day.</p>
+        <ul>
+          <li>99.2% on time</li><li>Photo at the door</li><li>Two retries included</li><li>Up to 25 kg</li><li>Returns label included</li>
+        </ul>
+        <a class="btn btn-primary" href="#contact" data-magnetic>Request rates</a>
+      </article>
+      <article class="price glass" data-tilt data-reveal>
+        <span class="price-name">Dedicated</span>
+        <div class="price-amount"><b>Custom</b><span>/month</span></div>
+        <p>A van, a driver and your branding, five days a week.</p>
+        <ul>
+          <li>Named driver</li><li>Fixed daily route</li><li>Branded van</li><li>Weekly report</li>
+        </ul>
+        <a class="btn btn-glass" href="#contact" data-magnetic>Talk to us</a>
+      </article>
+    </div>
+  </section>
+
+  <!-- ── METRICS ── -->
+  <section class="section tight">
+    <div class="metrics glass" data-reveal>
+      <div class="metric"><b class="counter" data-count="4.8" data-suffix="M">0</b><span>parcels a year</span></div>
+      <div class="metric"><b class="counter" data-count="99.2" data-suffix="%">0</b><span>on time</span></div>
+      <div class="metric"><b class="counter" data-count="38" data-suffix="">0</b><span>electric vans</span></div>
+      <div class="metric"><b class="counter" data-count="96" data-suffix="%">0</b><span>first-time delivery</span></div>
+    </div>
+  </section>
+
+  <!-- ── WORD SWAP + STEPS ── -->
+  <section class="section">
+    <div class="section-head wide">
+      <span class="kicker" data-reveal>03 · The route</span>
+      <h2 data-reveal>
+        One route for every
+        <span class="word-swap" data-word-swap="parcel|pallet|return|promise">parcel</span>.
+      </h2>
+      <p data-reveal>Whether it is one coat or forty, the parcel is scanned at every handover. If it stops moving, we call you before you notice.</p>
+    </div>
+    <div class="steps">
+      <div class="step" data-reveal><small>01 · Collect</small><b>From your door</b><span>Booked collections between 08:00 and 20:00, seven days a week.</span></div>
+      <div class="step" data-reveal><small>02 · Sort</small><b>At the depot</b><span>Every item weighed, scanned and matched to a route before it leaves.</span></div>
+      <div class="step" data-reveal><small>03 · Move</small><b>On the road</b><span>Electric vans on fixed routes, with a live feed our partners can read.</span></div>
+      <div class="step" data-reveal><small>04 · Prove</small><b>At the door</b><span>Photo, signature and a timestamp sent the moment it lands.</span></div>
+    </div>
+  </section>
+
+  <!-- ── QUOTE ── -->
+  <section class="section">
+    <div class="quote-band glass" data-reveal>
+      <span class="quote-mark">“</span>
+      <blockquote>We moved our whole fulfilment to them in a fortnight. The first week, late deliveries went from ninety to four. Nobody has apologised to a customer since.</blockquote>
+      <footer><span class="av" style="--g1:#5EBE97;--g2:#174D38">P</span><div><b>Priya Shah</b><br>Operations · Fold &amp; Co</div></footer>
+    </div>
+  </section>
+
+  <!-- ── FAQ ── -->
+  <section class="section faq-section">
+    <div class="section-head">
+      <span class="kicker" data-reveal>04 · Questions</span>
+      <h2 data-reveal>Routing, <em class="serif">answered.</em></h2>
+    </div>
+    <div class="faq-list">
+      <details class="faq glass" data-reveal>
+        <summary>Which areas do you cover?<span class="faq-plus">+</span></summary>
+        <p>Same-day across Greater London. Next-day across the UK, Netherlands and Portugal. Dedicated routes are built around your postcodes — ask for a coverage check.</p>
+      </details>
+      <details class="faq glass" data-reveal>
+        <summary>What happens if nobody is in?<span class="faq-plus">+</span></summary>
+        <p>The driver photographs the door and attempts a neighbour or safe place per your settings. Next-day includes two retries; same-day includes one.</p>
+      </details>
+      <details class="faq glass" data-reveal>
+        <summary>Is everything insured?<span class="faq-plus">+</span></summary>
+        <p>Up to £500 per parcel as standard, with higher cover arranged for pallets and dedicated routes. The certificate is shared with your first invoice.</p>
+      </details>
+      <details class="faq glass" data-reveal>
+        <summary>Can you handle returns?<span class="faq-plus">+</span></summary>
+        <p>Yes. We run pre-paid return labels, collect from the customer and scan back into your stock the same week.</p>
+      </details>
+    </div>
+  </section>
+
+  <!-- ── CONTACT ── -->
+  <section class="join" id="contact">
+    <div class="join-inner glass" data-reveal data-tilt>
+      <span class="kicker">Delivery enquiries</span>
+      <h2>Move with a network<br>that <em class="serif">answers.</em></h2>
+      <p>Send your postcodes and volumes. We reply within one working day with rates, cut-off times and a named account manager.</p>
+      <form class="join-form">
+        <div class="field glass"><span class="at">@</span><input type="email" placeholder="you@company.com" aria-label="Your email address" /></div>
+        <button class="btn btn-primary" type="submit" data-cursor="Send" data-sent="Rates sent ✓">Get rates <span class="arr">→</span></button>
+      </form>
+      <div class="join-meta"><span>Depots: London · Rotterdam · Lisbon</span><span>Replies within 1 working day</span></div>
+    </div>
+  </section>
+</main>
+
+<footer class="footer">
+  <div class="footer-grid">
+    <div class="footer-brand">
+      <a class="brand" href="index.html">
+        <svg class="brand-mark" viewBox="0 0 40 40" fill="none" aria-hidden="true">
+          <g stroke="currentColor" stroke-width="1.5"><circle cx="15" cy="24" r="8"/><circle cx="25" cy="24" r="8"/><circle cx="20" cy="15" r="8"/></g>
+          <circle cx="20" cy="21" r="2.4" fill="currentColor"/>
+        </svg>
+        <span>verdant</span>
+      </a>
+      <p>One company, three trades. Clothing, property and delivery since 2014.</p>
+      <span class="footer-status"><span class="dot live"></span> 38 vans on the road</span>
+    </div>
+    <div class="footer-col"><b>Divisions</b><a href="apparel.html">Apparel</a><a href="property.html">Property</a><a href="logistics.html">Delivery</a></div>
+    <div class="footer-col"><b>Company</b><a href="index.html#about">About</a><a href="index.html#work">Selected work</a><a href="index.html#voices">Voices</a><a href="#contact">Contact</a></div>
+    <div class="footer-col"><b>More</b><a href="library.html">Webild library</a><a href="#contact">Careers</a><a href="#contact">Press</a><a href="index.html">Verdant home</a></div>
+  </div>
+  <div class="footer-bottom">
+    <span>© <span id="year">2026</span> Verdant Group Ltd. Made, built and delivered in London.</span>
+    <span class="footer-kit">Composed from Webild — Sections · Components · Animation · Loaders</span>
+  </div>
+</footer>
+
+<script src="app.js"></script>
+</body>
+</html>

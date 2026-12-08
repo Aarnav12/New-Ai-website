@@ -1,0 +1,146 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1" />
+<title>Webild library — the pieces behind Verdant</title>
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 40 40'%3E%3Ccircle cx='20' cy='20' r='5.5' fill='%23f5f3ef'/%3E%3Cellipse cx='20' cy='20' rx='16' ry='6.5' stroke='%23f5f3ef' stroke-width='2' fill='none' transform='rotate(-24 20 20)'/%3E%3Ccircle cx='33' cy='12.5' r='2.6' fill='%235ef2d6'/%3E%3C/svg%3E" />
+<script>
+  /* A reload always starts at the top, never at the last scroll position. */
+  (function () {
+    var nav = performance.getEntriesByType && performance.getEntriesByType('navigation')[0];
+    var type = nav ? nav.type
+      : (performance.navigation && performance.navigation.type === 1 ? 'reload' : '');
+    if (type !== 'reload') return;
+    if ('scrollRestoration' in history) history.scrollRestoration = 'manual';
+    var toTop = function () {
+      try { scrollTo({ top: 0, left: 0, behavior: 'instant' }); }
+      catch (e) { scrollTo(0, 0); }
+    };
+    document.addEventListener('DOMContentLoaded', toTop);
+    addEventListener('load', toTop);
+  })();
+</script>
+<meta name="description" content="The complete Webild library used by Verdant: every animation, component, section, template, loader, showcase and reference, with live previews." />
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Instrument+Serif:ital@0;1&family=Inter+Tight:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="styles.css" />
+<link rel="stylesheet" href="library.css" />
+</head>
+<body class="library-page">
+
+<!-- ── BACKGROUND (Webild · Backgrounds / Aurora + Grid Lines + Corner Glow + Noise) ── -->
+<div class="bg-layers" aria-hidden="true">
+  <div class="bg-aurora"></div>
+  <div class="bg-grid"></div>
+  <div class="bg-glow g1"></div>
+  <div class="bg-glow g2"></div>
+  <div class="bg-noise"></div>
+</div>
+
+<!-- ── NAVBAR (Webild · Components / Navbars) ── -->
+<header class="nav" id="nav">
+  <div class="nav-inner glass">
+    <a class="brand" href="index.html">
+      <svg class="brand-mark" viewBox="0 0 40 40" fill="none" aria-hidden="true">
+        <g stroke="currentColor" stroke-width="1.5"><circle cx="15" cy="24" r="8"/><circle cx="25" cy="24" r="8"/><circle cx="20" cy="15" r="8"/></g>
+        <circle cx="20" cy="21" r="2.4" fill="currentColor"/>
+      </svg>
+      <span>verdant</span>
+    </a>
+    <nav class="nav-links" aria-label="Library">
+      <a href="index.html">Home</a>
+      <a href="#library" data-jump="animation">Animations</a>
+      <a href="#library" data-jump="sections">Sections</a>
+      <a href="#library" data-jump="templates">Templates</a>
+    </nav>
+    <div class="nav-cta">
+      <a class="btn btn-ghost" href="index.html#contact">Contact</a>
+      <a class="btn btn-primary" href="#library" data-jump="all">Browse all <span class="arr">↗</span></a>
+    </div>
+  </div>
+</header>
+
+<main id="library">
+
+  <!-- ── HERO (Webild · Sections / Hero + Word Reveal) ── -->
+  <section class="lib-hero">
+    <span class="pill glass"><span class="dot live"></span> every piece of Webild, mirrored</span>
+    <h1>The Webild <em class="serif">library.</em></h1>
+    <p class="lib-sub">
+      Every animation, component, section, template and loader behind the Verdant
+      site — 413 pieces, indexed here and running live.
+    </p>
+    <div class="lib-stats" id="libStats" aria-live="polite">
+      <span><b>413</b> pieces</span>
+      <span><b>7</b> families</span>
+      <span><b id="libShown">413</b> shown</span>
+    </div>
+
+    <div class="lib-tools glass">
+      <label class="lib-search">
+        <span class="lib-search-icon" aria-hidden="true">⌕</span>
+        <input type="search" id="libSearch" placeholder="Search 413 components — try “hero”, “button”, “faq”…" aria-label="Search the Webild library" autocomplete="off" />
+        <kbd>/</kbd>
+      </label>
+      <div class="lib-filters" id="libFilters" role="group" aria-label="Filter by category"></div>
+      <div class="lib-subfilters" id="libSubfilters" role="group" aria-label="Filter by collection" hidden></div>
+    </div>
+  </section>
+
+  <section class="lib-grid-wrap">
+    <div class="lib-empty" id="libEmpty" hidden>
+      <b>Nothing in this index.</b>
+      <span>Try a different word or switch family.</span>
+    </div>
+    <div class="lib-grid" id="libGrid"></div>
+  </section>
+
+  <!-- ── FOOTER ── -->
+  <footer class="footer lib-footer">
+    <div class="footer-grid">
+      <div class="footer-brand">
+        <a class="brand" href="index.html">
+          <svg class="brand-mark" viewBox="0 0 40 40" fill="none" aria-hidden="true">
+            <g stroke="currentColor" stroke-width="1.5"><circle cx="15" cy="24" r="8"/><circle cx="25" cy="24" r="8"/><circle cx="20" cy="15" r="8"/></g>
+            <circle cx="20" cy="21" r="2.4" fill="currentColor"/>
+          </svg>
+          <span>verdant</span>
+        </a>
+        <p>Every Webild animation, component, section, template and loader behind the Verdant site.</p>
+        <span class="footer-status"><span class="dot live"></span> 413 pieces indexed</span>
+      </div>
+      <div class="footer-col"><b>Families</b><a href="#library" data-jump="animation">Animations</a><a href="#library" data-jump="components">Components</a><a href="#library" data-jump="sections">Sections</a><a href="#library" data-jump="templates">Templates</a></div>
+      <div class="footer-col"><b>More</b><a href="#library" data-jump="loaders">Loaders</a><a href="#library" data-jump="showcase">Showcase</a><a href="#library" data-jump="references">References</a><a href="index.html">Verdant home</a></div>
+      <div class="footer-col"><b>About</b><a href="index.html#about">Company</a><a href="index.html#contact">Start a project</a><a href="https://webild-mcp-components.vercel.app" target="_blank" rel="noopener">Webild ↗</a></div>
+    </div>
+    <div class="footer-bottom">
+      <span>© <span id="year">2026</span> Verdant Group Ltd. Component index, kept in-house.</span>
+      <span class="footer-kit">Live previews served from Webild Components</span>
+    </div>
+  </footer>
+</main>
+
+<!-- ── LIVE VIEWER (Webild component in a modal) ── -->
+<div class="lib-modal" id="libModal" role="dialog" aria-modal="true" aria-labelledby="libModalTitle" hidden>
+  <div class="lib-modal-backdrop" data-close></div>
+  <div class="lib-modal-inner glass">
+    <header class="lib-modal-head">
+      <div>
+        <b id="libModalTitle">Component</b>
+        <small id="libModalPath">/</small>
+      </div>
+      <div class="lib-modal-actions">
+        <a class="btn btn-glass" id="libModalSource" href="#" target="_blank" rel="noopener">Open in new tab ↗</a>
+        <button class="lib-modal-close" id="libModalClose" data-close aria-label="Close preview">✕</button>
+      </div>
+    </header>
+    <div class="lib-modal-frame"><iframe id="libModalFrame" title="Live Webild preview"></iframe></div>
+  </div>
+</div>
+
+<script src="library-data.js"></script>
+<script src="library.js"></script>
+</body>
+</html>

@@ -1,0 +1,286 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1" />
+<title>Property — Verdant</title>
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 40 40'%3E%3Cg fill='none' stroke='%23D6F7E8' stroke-width='1.6'%3E%3Ccircle cx='15' cy='24' r='8'/%3E%3Ccircle cx='25' cy='24' r='8'/%3E%3Ccircle cx='20' cy='15' r='8'/%3E%3C/g%3E%3C/svg%3E" />
+<script>
+  (function () {
+    var nav = performance.getEntriesByType && performance.getEntriesByType('navigation')[0];
+    var type = nav ? nav.type
+      : (performance.navigation && performance.navigation.type === 1 ? 'reload' : '');
+    if (type !== 'reload') return;
+    if ('scrollRestoration' in history) history.scrollRestoration = 'manual';
+    var toTop = function () {
+      try { scrollTo({ top: 0, left: 0, behavior: 'instant' }); }
+      catch (e) { scrollTo(0, 0); }
+    };
+    document.addEventListener('DOMContentLoaded', toTop);
+    addEventListener('load', toTop);
+  })();
+</script>
+<meta name="description" content="Verdant Property acquires, refurbishes and manages homes and small commercial spaces across London, Rotterdam and Lisbon." />
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Instrument+Serif:ital@0;1&family=Inter+Tight:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+
+<div class="preloader" id="preloader">
+  <div class="preloader-grid" aria-hidden="true"></div>
+  <div class="preloader-inner">
+    <div class="loader-cube" aria-hidden="true">
+      <span class="face f1"></span><span class="face f2"></span><span class="face f3"></span>
+      <span class="face f4"></span><span class="face f5"></span><span class="face f6"></span>
+    </div>
+    <div class="loader-meta"><span class="loader-count" id="loaderCount">0</span><span class="pct">%</span></div>
+    <div class="loader-wordmark" aria-hidden="true">
+      <span>V</span><span>E</span><span>R</span><span>D</span><span>A</span><span>N</span><span>T</span>
+    </div>
+    <div class="loader-bar"><i id="loaderBar"></i></div>
+    <div class="loader-caption">surveying the block</div>
+  </div>
+</div>
+
+<div class="cursor" id="cursor" aria-hidden="true">
+  <span class="cursor-ring"></span>
+  <span class="cursor-dot"></span>
+  <span class="cursor-label" id="cursorLabel"></span>
+</div>
+
+<div class="bg-layers" aria-hidden="true">
+  <div class="bg-aurora"></div>
+  <div class="bg-grid"></div>
+  <div class="bg-glow g1"></div>
+  <div class="bg-glow g2"></div>
+  <div class="bg-noise"></div>
+</div>
+
+<header class="nav" id="nav">
+  <div class="nav-inner glass">
+    <a class="brand" href="index.html" data-cursor="Home">
+      <svg class="brand-mark" viewBox="0 0 40 40" fill="none" aria-hidden="true">
+        <g stroke="currentColor" stroke-width="1.5"><circle cx="15" cy="24" r="8"/><circle cx="25" cy="24" r="8"/><circle cx="20" cy="15" r="8"/></g>
+        <circle cx="20" cy="21" r="2.4" fill="currentColor"/>
+      </svg>
+      <span>verdant</span>
+    </a>
+    <nav class="nav-links" aria-label="Divisions">
+      <a href="apparel.html">Apparel</a>
+      <a href="property.html" class="is-current">Property</a>
+      <a href="logistics.html">Delivery</a>
+      <a href="index.html#about">Company</a>
+    </nav>
+    <div class="nav-cta">
+      <a class="btn btn-ghost" href="#contact">Contact</a>
+      <a class="btn btn-primary" href="#contact" data-magnetic>Book a viewing <span class="arr">↗</span></a>
+    </div>
+  </div>
+</header>
+
+<main>
+
+  <!-- ── PAGE HERO ── -->
+  <section class="page-hero">
+    <div class="page-hero-copy">
+      <span class="kicker" data-reveal>Verdant Property · Portfolio 2026</span>
+      <h1 data-reveal>Space that<br><em>holds value.</em></h1>
+      <p class="lede" data-reveal>We buy tired buildings, survey them properly and bring them back to letable condition. Homes, small commercial spaces and the management that keeps them worth owning.</p>
+      <div class="hero-actions" data-reveal>
+        <a class="btn btn-primary btn-lg" href="#listings" data-magnetic>See current listings <span class="arr">→</span></a>
+        <a class="btn btn-glass btn-lg" href="#contact" data-cursor="Viewing">Book a viewing <span class="arr">↗</span></a>
+      </div>
+      <div class="hero-facts" data-reveal>
+        <div><b>2,300</b><span>homes managed</span></div>
+        <div><b>96%</b><span>occupancy</span></div>
+        <div><b>11 wks</b><span>average refurb</span></div>
+      </div>
+    </div>
+    <div class="page-hero-media" data-reveal>
+      <img src="assets/property.jpg" alt="Marlow Court, a modern residential building at dusk" />
+      <div class="media-badge glass">
+        <div><b>Marlow Court</b><small>18 flats · Camden</small></div>
+        <span class="tag">4 reserved</span>
+      </div>
+    </div>
+  </section>
+
+  <!-- ── LISTINGS ── -->
+  <section class="section" id="listings">
+    <div class="section-head">
+      <span class="kicker" data-reveal>01 · On the market</span>
+      <h2 data-reveal>Three buildings, <em class="serif">handled in-house.</em></h2>
+      <p data-reveal>Acquired, refurbished and let by the same team. No agent in the middle, no surprise service charge.</p>
+    </div>
+    <div class="listing-grid">
+      <article class="listing" data-reveal data-tilt>
+        <div class="listing-media">
+          <img src="assets/interior.jpg" alt="Living room at Marlow Court with deep green walls and city windows" />
+          <span class="listing-status">2 available</span>
+        </div>
+        <div class="listing-body">
+          <h3>Marlow Court</h3>
+          <small>Camden · 1 and 2 bed flats</small>
+          <div class="listing-price"><span>From</span><b>£1,850 pcm</b></div>
+        </div>
+      </article>
+      <article class="listing" data-reveal data-tilt>
+        <div class="listing-media">
+          <img src="assets/street.jpg" alt="Harbour Flats, a row of restored London terraces at dusk" />
+          <span class="listing-status">Reserved</span>
+        </div>
+        <div class="listing-body">
+          <h3>Harbour Flats</h3>
+          <small>Wapping · 2 bed terraces</small>
+          <div class="listing-price"><span>Guide</span><b>£640,000</b></div>
+        </div>
+      </article>
+      <article class="listing" data-reveal data-tilt>
+        <div class="listing-media">
+          <img src="assets/property.jpg" alt="Copse House, a contemporary residential block" />
+          <span class="listing-status">Let agreed</span>
+        </div>
+        <div class="listing-body">
+          <h3>Copse House</h3>
+          <small>Deptford · studio to 3 bed</small>
+          <div class="listing-price"><span>From</span><b>£1,420 pcm</b></div>
+        </div>
+      </article>
+    </div>
+  </section>
+
+  <!-- ── SERVICES ── -->
+  <section class="section">
+    <div class="section-head">
+      <span class="kicker" data-reveal>02 · What we do</span>
+      <h2 data-reveal>From survey to <em class="serif">signed lease.</em></h2>
+    </div>
+    <div class="feature-grid">
+      <article class="feature glass" data-tilt data-reveal>
+        <span class="feature-num">01</span>
+        <div class="feature-icon">◍</div>
+        <h3>Acquisition</h3>
+        <p>Off-market sourcing with a full condition survey before we make an offer. We walk away from more buildings than we buy.</p>
+        <span class="feature-tag">Sourcing</span>
+      </article>
+      <article class="feature glass" data-tilt data-reveal>
+        <span class="feature-num">02</span>
+        <div class="feature-icon">⬡</div>
+        <h3>Refurbishment</h3>
+        <p>Our own joinery and site team. Eleven weeks average for a residential conversion, snag list signed off before handover.</p>
+        <span class="feature-tag">Build</span>
+      </article>
+      <article class="feature glass" data-tilt data-reveal>
+        <span class="feature-num">03</span>
+        <div class="feature-icon">◔</div>
+        <h3>Lettings</h3>
+        <p>Viewings, references and contracts handled directly. Rents priced from the street, not from a spreadsheet.</p>
+        <span class="feature-tag">Letting</span>
+      </article>
+      <article class="feature glass wide" data-tilt data-reveal>
+        <span class="feature-num">04</span>
+        <div class="feature-icon">✦</div>
+        <h3>Management</h3>
+        <p>One named manager per building, a 24-hour repairs line and a service charge you can read line by line. We keep the same standard across all 2,300 homes.</p>
+        <span class="feature-tag">Aftercare</span>
+        <div class="feature-orbit" aria-hidden="true"><span class="fo-core av" style="--g1:#5EBE97;--g2:#174D38">V</span><span class="fo-dot d1 av" style="--g1:#2E7D5B;--g2:#D6F7E8">1</span><span class="fo-dot d2 av" style="--g1:#174D38;--g2:#5EBE97">2</span><span class="fo-dot d3 av" style="--g1:#D6F7E8;--g2:#2E7D5B">3</span></div>
+      </article>
+    </div>
+  </section>
+
+  <!-- ── WORD SWAP + PROCESS ── -->
+  <section class="section">
+    <div class="section-head wide">
+      <span class="kicker" data-reveal>03 · The method</span>
+      <h2 data-reveal>
+        Built for the way you
+        <span class="word-swap" data-word-swap="live|work|grow|gather">live</span>.
+      </h2>
+      <p data-reveal>Good buildings are not styled into value. They are surveyed, insulated, rewired and finished in the right order. We publish that order.</p>
+    </div>
+    <div class="steps">
+      <div class="step" data-reveal><small>01 · Source</small><b>Find the block</b><span>Off-market and auction, with a condition survey before any offer.</span></div>
+      <div class="step" data-reveal><small>02 · Survey</small><b>Open the walls</b><span>Structure, damp, services and acoustics checked by our own team.</span></div>
+      <div class="step" data-reveal><small>03 · Build</small><b>Refurbish once</b><span>Joinery, electrics and heating done in one programme, not patched.</span></div>
+      <div class="step" data-reveal><small>04 · Let</small><b>Hand over</b><span>Snag list signed, keys issued, manager named before the first night.</span></div>
+    </div>
+  </section>
+
+  <!-- ── QUOTE ── -->
+  <section class="section">
+    <div class="quote-band glass" data-reveal>
+      <span class="quote-mark">“</span>
+      <blockquote>We have let with them three times. The flat is ready when they say it is ready, and the tenant stays. That is the whole review.</blockquote>
+      <footer><span class="av" style="--g1:#2E7D5B;--g2:#D6F7E8">M</span><div><b>Marcus Bell</b><br>Landlord · 14 units</div></footer>
+    </div>
+  </section>
+
+  <!-- ── FAQ ── -->
+  <section class="section faq-section">
+    <div class="section-head">
+      <span class="kicker" data-reveal>04 · Questions</span>
+      <h2 data-reveal>Before you <em class="serif">view.</em></h2>
+    </div>
+    <div class="faq-list">
+      <details class="faq glass" data-reveal>
+        <summary>Do you manage buildings you did not develop?<span class="faq-plus">+</span></summary>
+        <p>Yes, subject to a survey. We take on third-party blocks when the building is sound and the owner is willing to fund the first year of planned maintenance.</p>
+      </details>
+      <details class="faq glass" data-reveal>
+        <summary>What is included in the rent?<span class="faq-plus">+</span></summary>
+        <p>Building insurance, communal cleaning and the repairs line. Utilities and council tax stay in the tenant's name. The service charge breakdown is two pages, not twenty.</p>
+      </details>
+      <details class="faq glass" data-reveal>
+        <summary>How quickly can a refurbishment start?<span class="faq-plus">+</span></summary>
+        <p>Four to six weeks after exchange, once the survey and party wall notices are complete. We do not start before the paperwork is closed.</p>
+      </details>
+      <details class="faq glass" data-reveal>
+        <summary>Do you sell to owner-occupiers?<span class="faq-plus">+</span></summary>
+        <p>Harbour Flats and part of Marlow Court are for sale. The rest of the portfolio is retained and let. Ask for the availability sheet.</p>
+      </details>
+    </div>
+  </section>
+
+  <!-- ── CONTACT ── -->
+  <section class="join" id="contact">
+    <div class="join-inner glass" data-reveal data-tilt>
+      <span class="kicker">Property enquiries</span>
+      <h2>Tell us the street,<br>we'll tell you the <em class="serif">block.</em></h2>
+      <p>Viewings run Tuesday to Saturday. Send an email and we will reply with times, floor plans and the honest state of the building.</p>
+      <form class="join-form">
+        <div class="field glass"><span class="at">@</span><input type="email" placeholder="you@company.com" aria-label="Your email address" /></div>
+        <button class="btn btn-primary" type="submit" data-cursor="Send" data-sent="Enquiry sent ✓">Book a viewing <span class="arr">→</span></button>
+      </form>
+      <div class="join-meta"><span>Portfolio: London · Rotterdam</span><span>Viewings Tue–Sat</span></div>
+    </div>
+  </section>
+</main>
+
+<footer class="footer">
+  <div class="footer-grid">
+    <div class="footer-brand">
+      <a class="brand" href="index.html">
+        <svg class="brand-mark" viewBox="0 0 40 40" fill="none" aria-hidden="true">
+          <g stroke="currentColor" stroke-width="1.5"><circle cx="15" cy="24" r="8"/><circle cx="25" cy="24" r="8"/><circle cx="20" cy="15" r="8"/></g>
+          <circle cx="20" cy="21" r="2.4" fill="currentColor"/>
+        </svg>
+        <span>verdant</span>
+      </a>
+      <p>One company, three trades. Clothing, property and delivery since 2014.</p>
+      <span class="footer-status"><span class="dot live"></span> 2,300 homes managed</span>
+    </div>
+    <div class="footer-col"><b>Divisions</b><a href="apparel.html">Apparel</a><a href="property.html">Property</a><a href="logistics.html">Delivery</a></div>
+    <div class="footer-col"><b>Company</b><a href="index.html#about">About</a><a href="index.html#work">Selected work</a><a href="index.html#voices">Voices</a><a href="#contact">Contact</a></div>
+    <div class="footer-col"><b>More</b><a href="library.html">Webild library</a><a href="#contact">Careers</a><a href="#contact">Press</a><a href="index.html">Verdant home</a></div>
+  </div>
+  <div class="footer-bottom">
+    <span>© <span id="year">2026</span> Verdant Group Ltd. Made, built and delivered in London.</span>
+    <span class="footer-kit">Composed from Webild — Sections · Components · Animation · Loaders</span>
+  </div>
+</footer>
+
+<script src="app.js"></script>
+</body>
+</html>

@@ -1,0 +1,263 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1" />
+<title>Apparel — Verdant</title>
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 40 40'%3E%3Cg fill='none' stroke='%23D6F7E8' stroke-width='1.6'%3E%3Ccircle cx='15' cy='24' r='8'/%3E%3Ccircle cx='25' cy='24' r='8'/%3E%3Ccircle cx='20' cy='15' r='8'/%3E%3C/g%3E%3C/svg%3E" />
+<script>
+  (function () {
+    var nav = performance.getEntriesByType && performance.getEntriesByType('navigation')[0];
+    var type = nav ? nav.type
+      : (performance.navigation && performance.navigation.type === 1 ? 'reload' : '');
+    if (type !== 'reload') return;
+    if ('scrollRestoration' in history) history.scrollRestoration = 'manual';
+    var toTop = function () {
+      try { scrollTo({ top: 0, left: 0, behavior: 'instant' }); }
+      catch (e) { scrollTo(0, 0); }
+    };
+    document.addEventListener('DOMContentLoaded', toTop);
+    addEventListener('load', toTop);
+  })();
+</script>
+<meta name="description" content="Verdant Apparel: outerwear, knitwear and workwear cut in small runs in Porto, designed in London and repaired for as long as you keep it." />
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Instrument+Serif:ital@0;1&family=Inter+Tight:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+
+<div class="preloader" id="preloader">
+  <div class="preloader-grid" aria-hidden="true"></div>
+  <div class="preloader-inner">
+    <div class="loader-cube" aria-hidden="true">
+      <span class="face f1"></span><span class="face f2"></span><span class="face f3"></span>
+      <span class="face f4"></span><span class="face f5"></span><span class="face f6"></span>
+    </div>
+    <div class="loader-meta"><span class="loader-count" id="loaderCount">0</span><span class="pct">%</span></div>
+    <div class="loader-wordmark" aria-hidden="true">
+      <span>V</span><span>E</span><span>R</span><span>D</span><span>A</span><span>N</span><span>T</span>
+    </div>
+    <div class="loader-bar"><i id="loaderBar"></i></div>
+    <div class="loader-caption">pressing the collection</div>
+  </div>
+</div>
+
+<div class="cursor" id="cursor" aria-hidden="true">
+  <span class="cursor-ring"></span>
+  <span class="cursor-dot"></span>
+  <span class="cursor-label" id="cursorLabel"></span>
+</div>
+
+<div class="bg-layers" aria-hidden="true">
+  <div class="bg-aurora"></div>
+  <div class="bg-grid"></div>
+  <div class="bg-glow g1"></div>
+  <div class="bg-glow g2"></div>
+  <div class="bg-noise"></div>
+</div>
+
+<header class="nav" id="nav">
+  <div class="nav-inner glass">
+    <a class="brand" href="index.html" data-cursor="Home">
+      <svg class="brand-mark" viewBox="0 0 40 40" fill="none" aria-hidden="true">
+        <g stroke="currentColor" stroke-width="1.5"><circle cx="15" cy="24" r="8"/><circle cx="25" cy="24" r="8"/><circle cx="20" cy="15" r="8"/></g>
+        <circle cx="20" cy="21" r="2.4" fill="currentColor"/>
+      </svg>
+      <span>verdant</span>
+    </a>
+    <nav class="nav-links" aria-label="Divisions">
+      <a href="apparel.html" class="is-current">Apparel</a>
+      <a href="property.html">Property</a>
+      <a href="logistics.html">Delivery</a>
+      <a href="index.html#about">Company</a>
+    </nav>
+    <div class="nav-cta">
+      <a class="btn btn-ghost" href="#contact">Contact</a>
+      <a class="btn btn-primary" href="#contact" data-magnetic>Start a project <span class="arr">↗</span></a>
+    </div>
+  </div>
+</header>
+
+<main>
+
+  <!-- ── PAGE HERO ── -->
+  <section class="page-hero">
+    <div class="page-hero-copy">
+      <span class="kicker" data-reveal>Verdant Apparel · AW26</span>
+      <h1 data-reveal>Cut for the<br><em>long run.</em></h1>
+      <p class="lede" data-reveal>Outerwear, knitwear and workwear in small runs, made with mills we have used for a decade. Designed in London, cut in Porto, and repaired for as long as you keep wearing it.</p>
+      <div class="hero-actions" data-reveal>
+        <a class="btn btn-primary btn-lg" href="#collection" data-magnetic>View the collection <span class="arr">→</span></a>
+        <a class="btn btn-glass btn-lg" href="#contact" data-cursor="Talk">Talk to the studio <span class="arr">↗</span></a>
+      </div>
+      <div class="hero-facts" data-reveal>
+        <div><b>9</b><span>partner mills</span></div>
+        <div><b>12</b><span>styles a season</span></div>
+        <div><b>68%</b><span>recycled fibre</span></div>
+      </div>
+    </div>
+    <div class="page-hero-media" data-reveal>
+      <img src="assets/apparel.jpg" alt="Model wearing the Verdant Ashdown coat in emerald wool" />
+      <div class="media-badge glass">
+        <div><b>Ashdown Coat</b><small>Recycled wool · AW26</small></div>
+        <span class="tag">Sample approved</span>
+      </div>
+    </div>
+  </section>
+
+  <!-- ── COLLECTION ── -->
+  <section class="section" id="collection">
+    <div class="section-head">
+      <span class="kicker" data-reveal>01 · The collection</span>
+      <h2 data-reveal>Twelve pieces. <em class="serif">No filler.</em></h2>
+      <p data-reveal>One coherent wardrobe per season, built around layering and repair rather than novelty. Everything here is in production now.</p>
+    </div>
+    <div class="collection-grid">
+      <article class="product" data-reveal>
+        <div class="product-media"><img src="assets/apparel.jpg" alt="Ashdown coat in emerald recycled wool" /></div>
+        <div class="product-body">
+          <b>Ashdown Coat</b><small>Recycled wool · unlined</small>
+          <div class="product-row"><span>£340</span><span class="swatch"><i></i><i></i><i></i></span></div>
+        </div>
+      </article>
+      <article class="product" data-reveal>
+        <div class="product-media"><img src="assets/product.jpg" alt="Fen knit folded with a scarf" /></div>
+        <div class="product-body">
+          <b>Fen Knit</b><small>Merino · mulesing-free</small>
+          <div class="product-row"><span>£120</span><span class="swatch"><i></i><i></i><i></i></span></div>
+        </div>
+      </article>
+      <article class="product" data-reveal>
+        <div class="product-media"><img src="assets/overshirt.jpg" alt="Weave overshirt on a wooden hanger" /></div>
+        <div class="product-body">
+          <b>Weave Overshirt</b><small>Linen and wool · unlined</small>
+          <div class="product-row"><span>£165</span><span class="swatch"><i></i><i></i><i></i></span></div>
+        </div>
+      </article>
+      <article class="product" data-reveal>
+        <div class="product-media"><img src="assets/fabric.jpg" alt="Close-up of the wool and linen cloth used for the collection" /></div>
+        <div class="product-body">
+          <b>Marlow Trouser</b><small>Cotton twill · garment dyed</small>
+          <div class="product-row"><span>£140</span><span class="swatch"><i></i><i></i><i></i></span></div>
+        </div>
+      </article>
+    </div>
+  </section>
+
+  <!-- ── MATERIALS ── -->
+  <section class="section">
+    <div class="split">
+      <div class="split-media" data-reveal>
+        <img src="assets/fabric.jpg" alt="Woven emerald wool and linen in the Verdant studio" />
+      </div>
+      <div>
+        <span class="kicker" data-reveal>02 · Materials</span>
+        <h2 data-reveal>Cloth we can <em class="serif">name.</em></h2>
+        <p data-reveal>Every fabric is traceable to a mill and a batch. We keep the swatch books on the studio wall, and we tell you which one your coat came from.</p>
+        <ul class="spec-list" data-reveal>
+          <li><span>Shell fabric</span><b>Recycled wool · 68%</b></li>
+          <li><span>Knitwear</span><b>Merino, mulesing-free</b></li>
+          <li><span>Linen</span><b>Normandy, rain-fed</b></li>
+          <li><span>Buttons</span><b>Corozo nut, untreated</b></li>
+          <li><span>Repairs</span><b>Free for two years</b></li>
+        </ul>
+      </div>
+    </div>
+  </section>
+
+  <!-- ── WORD SWAP ── -->
+  <section class="section">
+    <div class="section-head wide">
+      <span class="kicker" data-reveal>03 · How it wears</span>
+      <h2 data-reveal>
+        Designed to be
+        <span class="word-swap" data-word-swap="worn|washed|repaired|kept">worn</span>.
+      </h2>
+      <p data-reveal>A coat should survive a decade of winters, not a season of photographs. We build for the second and third owner, not just the first.</p>
+    </div>
+    <div class="steps">
+      <div class="step" data-reveal><small>01 · Pattern</small><b>Drafted in London</b><span>Every block is fitted on six body types before a single metre is cut.</span></div>
+      <div class="step" data-reveal><small>02 · Sample</small><b>Cut in Porto</b><span>Two sample rounds with the same pattern cutter, then a wear test for 60 days.</span></div>
+      <div class="step" data-reveal><small>03 · Make</small><b>Small runs</b><span>150 to 400 units per style. No dead stock, no end-of-season bonfire.</span></div>
+      <div class="step" data-reveal><small>04 · Mend</small><b>Repaired for free</b><span>Two years of repairs included, then at cost for as long as we exist.</span></div>
+    </div>
+  </section>
+
+  <!-- ── QUOTE ── -->
+  <section class="section">
+    <div class="quote-band glass" data-reveal>
+      <span class="quote-mark">“</span>
+      <blockquote>They rewrote the fit on our staff uniform after the first wear test, then delivered a week early. That is not how this industry usually works.</blockquote>
+      <footer><span class="av" style="--g1:#5EBE97;--g2:#174D38">R</span><div><b>Ruth Adeyemi</b><br>Head of studio · Fold &amp; Co</div></footer>
+    </div>
+  </section>
+
+  <!-- ── FAQ ── -->
+  <section class="section faq-section">
+    <div class="section-head">
+      <span class="kicker" data-reveal>04 · Questions</span>
+      <h2 data-reveal>The practical <em class="serif">bits.</em></h2>
+    </div>
+    <div class="faq-list">
+      <details class="faq glass" data-reveal>
+        <summary>What is the minimum order?<span class="faq-plus">+</span></summary>
+        <p>150 units per style for stock collections, 60 for a first sample run. Uniform programmes can start at 40 with a shared pattern.</p>
+      </details>
+      <details class="faq glass" data-reveal>
+        <summary>How long does a collection take?<span class="faq-plus">+</span></summary>
+        <p>Fourteen to eighteen weeks from approved pattern to delivery, including two sample rounds and a 60-day wear test. Rush runs exist; we will tell you what they cost in quality.</p>
+      </details>
+      <details class="faq glass" data-reveal>
+        <summary>Do you repair outside the warranty?<span class="faq-plus">+</span></summary>
+        <p>Yes. Two years are free, after that we charge for labour and parts at cost. Send it in, we will quote before touching it.</p>
+      </details>
+      <details class="faq glass" data-reveal>
+        <summary>Can you match an existing uniform?<span class="faq-plus">+</span></summary>
+        <p>Usually. Send us the garment and the colour reference; we will grade it, match the cloth and return the original with the quote.</p>
+      </details>
+    </div>
+  </section>
+
+  <!-- ── CONTACT ── -->
+  <section class="join" id="contact">
+    <div class="join-inner glass" data-reveal data-tilt>
+      <span class="kicker">Apparel enquiries</span>
+      <h2>Bring us a garment<br>you already <em class="serif">love.</em></h2>
+      <p>Tell us the style, the quantity and the deadline. We reply with a route, a price and an honest answer on timing.</p>
+      <form class="join-form">
+        <div class="field glass"><span class="at">@</span><input type="email" placeholder="you@company.com" aria-label="Your email address" /></div>
+        <button class="btn btn-primary" type="submit" data-cursor="Send" data-sent="Enquiry sent ✓">Send enquiry <span class="arr">→</span></button>
+      </form>
+      <div class="join-meta"><span>Studio: Hackney, London</span><span>Make: Porto, Portugal</span></div>
+    </div>
+  </section>
+</main>
+
+<footer class="footer">
+  <div class="footer-grid">
+    <div class="footer-brand">
+      <a class="brand" href="index.html">
+        <svg class="brand-mark" viewBox="0 0 40 40" fill="none" aria-hidden="true">
+          <g stroke="currentColor" stroke-width="1.5"><circle cx="15" cy="24" r="8"/><circle cx="25" cy="24" r="8"/><circle cx="20" cy="15" r="8"/></g>
+          <circle cx="20" cy="21" r="2.4" fill="currentColor"/>
+        </svg>
+        <span>verdant</span>
+      </a>
+      <p>One company, three trades. Clothing, property and delivery since 2014.</p>
+      <span class="footer-status"><span class="dot live"></span> AW26 in production</span>
+    </div>
+    <div class="footer-col"><b>Divisions</b><a href="apparel.html">Apparel</a><a href="property.html">Property</a><a href="logistics.html">Delivery</a></div>
+    <div class="footer-col"><b>Company</b><a href="index.html#about">About</a><a href="index.html#work">Selected work</a><a href="index.html#voices">Voices</a><a href="#contact">Contact</a></div>
+    <div class="footer-col"><b>More</b><a href="library.html">Webild library</a><a href="#contact">Careers</a><a href="#contact">Press</a><a href="index.html">Verdant home</a></div>
+  </div>
+  <div class="footer-bottom">
+    <span>© <span id="year">2026</span> Verdant Group Ltd. Made, built and delivered in London.</span>
+    <span class="footer-kit">Composed from Webild — Sections · Components · Animation · Loaders</span>
+  </div>
+</footer>
+
+<script src="app.js"></script>
+</body>
+</html>
