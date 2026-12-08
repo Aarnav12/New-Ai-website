@@ -808,7 +808,8 @@ main{position:relative;z-index:1}
   .pricing-grid{grid-template-columns:1fr;max-width:520px;margin:0 auto}
   .price.featured{transform:none}
   .footer-grid{grid-template-columns:1fr 1fr}
-  .nav-links{display:none}
+  .nav-inner{gap:18px}
+  .nav-links{gap:18px;font-size:13px}
 }
 @media (max-width:720px){
   .nav{top:12px;padding:0 12px}
@@ -1103,6 +1104,48 @@ main{position:relative;z-index:1}
   .quote-band .quote-mark{display:none}
   .stat-strip{padding:22px}
   .hero-facts{gap:22px}
+}
+
+/* ── SMALL SCREENS: two-row nav + flowing hero collage ───── */
+@media (max-width:1080px){
+  /* nav: brand + CTA on the first row, division links on the second */
+  .nav-inner{flex-wrap:wrap;gap:0 10px;border-radius:22px;padding:9px 10px 9px 14px}
+  .nav-inner::after{border-radius:22px}
+  .nav-links{
+    order:3;display:flex;width:100%;margin:9px 0 0;gap:0;justify-content:space-between;
+    padding-top:9px;border-top:1px solid rgba(214,247,232,.16);
+    font-size:12.5px;letter-spacing:.03em;
+  }
+  .nav-links a::after{bottom:-3px}
+  .nav-cta{margin-left:auto}
+  .nav-cta .btn-primary{padding:9px 14px;font-size:13px}
+  .hero{padding-top:146px}
+  .page-hero{padding-top:146px}
+
+  /* hero visual: cards sit in a grid instead of stacking on each other */
+  .hero-stage{height:auto;display:block;margin-top:24px}
+  .tri-stage{display:flex;flex-direction:column;gap:12px;height:auto;margin:0;transform:none;perspective:none}
+  .tri-stack{
+    position:static;display:grid;grid-template-columns:1fr 1fr;gap:10px;
+    perspective:none;transform:none!important;will-change:auto;
+  }
+  .tri-panel{
+    position:static;inset:auto;left:auto;right:auto;top:auto;bottom:auto;width:auto;height:auto;
+    border-radius:16px;transform:none!important;animation:none!important;
+    box-shadow:0 34px 60px -44px #000,inset 0 1px 0 rgba(255,255,255,.28);
+  }
+  .tri-a{grid-column:1;grid-row:1;aspect-ratio:4/5}
+  .tri-b{grid-column:2;grid-row:1;aspect-ratio:4/5}
+  .tri-c{grid-column:1/-1;grid-row:2;aspect-ratio:16/9}
+  .tri-core{position:static;order:-1;align-self:flex-start;padding:10px 14px;border-radius:14px}
+  .tri-core b{font-size:17px;white-space:normal}
+  .tri-n1,.tri-n2{display:none}
+}
+@media (max-width:520px){
+  .tri-stack{grid-template-columns:1fr}
+  .tri-a,.tri-b,.tri-c{grid-column:1;grid-row:auto;aspect-ratio:3/2}
+  .tri-panel figcaption{font-size:10px;letter-spacing:.12em}
+  .hero-facts{display:grid;grid-template-columns:1fr 1fr;gap:18px 20px}
 }
 
 @media (prefers-reduced-motion:reduce){
